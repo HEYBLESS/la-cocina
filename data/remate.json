@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-18T01:46:01.231Z",
+ "actualizado": "2026-12-09T15:39:47.296Z",
  "precio": 15,
  "total": 27,
- "quedan": 27,
+ "quedan": 26,
  "terminos": [
   "Los beats del Remate del Chef se venden en calidad de productor fantasma: puedes lanzar y registrar la canción como tuya sin dar créditos a HEY BLESS!.",
   "HEY BLESS! no reclama créditos, regalías, splits ni Content ID sobre la canción.",
@@ -99,14 +99,6 @@
    "genero": "",
    "audio": "audio/remate/dosis-92-bpm.mp3",
    "pid": "1DMcMuz2TpO9lbMj97d5aeKrBOUezK5nL"
-  },
-  {
-   "id": "duro-109bpm",
-   "nombre": "Duro",
-   "bpm": 109,
-   "genero": "",
-   "audio": "audio/remate/duro-109bpm.mp3",
-   "pid": "1tb0Fg5Ursd9EvY1-Po7x0fWgQ5CsjkmA"
   },
   {
    "id": "elektrica-112bpm",
