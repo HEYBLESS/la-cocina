@@ -1374,5 +1374,15 @@
     "fecha": "2026-11-11",
     "destacado": false,
     "vendido": false
+  },
+  {
+    "nombre": "No Quiere Parar",
+    "bpm": 105,
+    "genero": "Bbm",
+    "audio": "audio/beats/no quiere parar_105BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": false,
+    "vendido": false
   }
 ]
