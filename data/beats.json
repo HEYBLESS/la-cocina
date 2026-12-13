@@ -1407,5 +1407,16 @@
     "fecha": "2026-12-13",
     "destacado": false,
     "vendido": false
+  },
+  {
+    "nombre": "+ DE LAS 10",
+    "bpm": 78,
+    "tono": "Am",
+    "genero": "Reggaeton Old School",
+    "audio": "audio/beats/+ DE LAS 10_78BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": false,
+    "vendido": false
   }
 ]
