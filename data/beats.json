@@ -1396,5 +1396,16 @@
     "fecha": "2026-12-13",
     "destacado": true,
     "vendido": false
+  },
+  {
+    "nombre": "Afrodisiaco",
+    "bpm": 83,
+    "tono": "Cm",
+    "genero": "Dancehall",
+    "audio": "audio/beats/AFRODISIACO_83BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": false,
+    "vendido": false
   }
 ]
