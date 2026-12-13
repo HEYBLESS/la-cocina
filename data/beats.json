@@ -1378,11 +1378,23 @@
   {
     "nombre": "No Quiere Parar",
     "bpm": 105,
-    "genero": "Bbm",
+    "tono": "Bbm",
+    "genero": "Afrodembow",
     "audio": "audio/beats/no quiere parar_105BPM_TAG.mp3",
     "portada": "img/beats/PORTADA.png",
     "fecha": "2026-12-13",
     "destacado": false,
+    "vendido": false
+  },
+  {
+    "nombre": "PASARELA",
+    "bpm": 104,
+    "tono": "Bbm",
+    "genero": "Electroflow",
+    "audio": "audio/beats/PASARELA_104BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": true,
     "vendido": false
   }
 ]
