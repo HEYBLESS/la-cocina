@@ -1418,5 +1418,16 @@
     "fecha": "2026-12-13",
     "destacado": false,
     "vendido": false
+  },
+  {
+    "nombre": "Aquellos Recuerdos",
+    "bpm": 85,
+    "tono": "Dm",
+    "genero": "Reggaeton Old School",
+    "audio": "audio/beats/AQUELLOS RECUERDOS_85BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": false,
+    "vendido": false
   }
 ]
