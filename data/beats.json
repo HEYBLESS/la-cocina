@@ -1429,5 +1429,16 @@
     "fecha": "2026-12-13",
     "destacado": false,
     "vendido": false
+  },
+  {
+    "nombre": "Nota de Voz",
+    "bpm": 79,
+    "tono": "Bbm",
+    "genero": "Reggaeton Old School",
+    "audio": "audio/beats/NOTA DE VOZ_79BPM_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-13",
+    "destacado": false,
+    "vendido": false
   }
 ]
