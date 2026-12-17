@@ -1440,5 +1440,16 @@
     "fecha": "2026-12-13",
     "destacado": false,
     "vendido": false
+  },
+  {
+    "nombre": "Ella Quiere",
+    "bpm": 85,
+    "tono": "Am",
+    "genero": "Reggaeton Old School",
+    "audio": "audio/beats/ELLA QUIERE_85_TAG.mp3",
+    "portada": "img/beats/PORTADA.png",
+    "fecha": "2026-12-17",
+    "destacado": false,
+    "vendido": false
   }
 ]
